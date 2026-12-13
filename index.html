@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sundargarh Engineering School provides one of the earliest forms of technical studies, which has been vital in setting the standard of brilliance.">
+<meta name="author" content="Shiba meher">
+<title>Sundargarh Engineering School</title>
+<link rel="shortcut icon" href="iamges/logo.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:"Segoe UI",Arial,sans-serif;color:#222;line-height:1.6;background:#fff}
+h1{font-size:2rem;margin-bottom:.4rem}
+section{padding:60px 8%;text-align:center}
+section>p{color:#555;max-width:760px;margin:0 auto 30px}
+.alt{background:#f2f6f6}
+/* Navbar */
+nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:8px 6%;background:#0f3d3e}
+#logo-img{height:50px}
+.nav-links ul li{display:inline-block;padding:8px 12px}
+.nav-links a{color:#fff;text-decoration:none;font-size:15px}
+.nav-links a:hover{color:#f0b429}
+nav .icon{display:none;color:#fff;font-size:24px;cursor:pointer}
+/* Hero */
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#fff;text-align:center;padding:100px 8% 60px;
+background:linear-gradient(rgba(4,9,30,.7),rgba(4,9,30,.7)),url(iamges/backg.jpg) center/cover,#3e260f}
+.hero h1{font-size:clamp(2.2rem,6vw,3.8rem)}
+.hero h2{font-weight:400;margin-bottom:12px}
+.hero p{max-width:640px;margin-bottom:24px;color:#ddd}
+.hero-btn{display:inline-block;padding:12px 32px;border:1px solid #fff;color:#fff;text-decoration:none;border-radius:4px;transition:.3s}
+.hero-btn:hover{background:#f00707;border-color:#e90909;color:#000}
+/* Cards */
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;text-align:left}
+.course-col{background:#fff;border-radius:10px;padding:22px;box-shadow:0 2px 10px rgba(0,0,0,.08);transition:.3s}
+.course-col:hover{box-shadow:0 6px 20px rgba(0, 0, 0, 0.849)}
+.course-col h2{font-size:1.15rem;margin-bottom:8px;color:#0f3d3e}
+.facilities-col{border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.facilities-col img{width:100%;height:200px;object-fit:cover;display:block;background:#cfdede}
+.facilities-col h3,.facilities-col p{padding:0 18px}.facilities-col h3{margin:14px 0 6px}.facilities-col p{padding-bottom:18px;color:#555}
+/* Table */
+.table-wrap{overflow-x:auto}
+table{margin:auto;border-collapse:collapse;min-width:420px;width:100%;max-width:700px}
+th,td{padding:12px;border-bottom:1px solid #ccc;text-align:left}
+th{background:#0f3d3e;color:#fff}
+/* Forms */
+.r_form{max-width:520px;margin:auto;background:#fff;border-radius:10px;padding:28px;box-shadow:0 2px 14px rgba(0,0,0,.1);text-align:left}
+.input_wrap{margin-bottom:16px}
+.input_wrap>label{display:block;font-weight:600;margin-bottom:6px}
+.input_item{position:relative}
+.input_item i{position:absolute;left:12px;top:13px;color:#7da1a1}
+.input{width:100%;padding:10px 12px 10px 38px;border:1px solid #bbb;border-radius:6px;font:inherit;min-height:42px;background:#fff}
+textarea.input{min-height:110px;resize:vertical}
+.input_radio{display:flex;gap:18px;flex-wrap:wrap}
+.button,.clear_ad{width:100%;padding:12px;border:0;border-radius:6px;font:inherit;font-weight:600;cursor:pointer;margin-top:8px}
+.button{background: #e70808c5;color:#fff}.button:hover{background: #3e0f0f}
+.clear_ad{background:#ddd}
+.hint{font-size:.85rem;color:#777;margin:-8px 0 12px}
+.msg{margin-top:12px;font-weight:600;color:#155e60}
+.map-link{display:inline-block;margin-bottom:16px;color:#0f3d3e}
+/* Footer */
+.footer{background:#0f3d3e;color:#eedede}
+.footer h4{font-size:1.3rem;margin-bottom:10px;color:#e9e1e1}
+#copyright{margin-top:14px;font-size:.9rem}
+@media (max-width:760px){
+ nav .icon{display:block}
+ .nav-links{position:fixed;top:0;right:-220px;width:200px;height:100vh;background:#0f3d3e;padding-top:60px;transition:right .4s}
+ .nav-links ul li{display:block}
+ .nav-links .icon{position:absolute;top:14px;left:16px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#home"><img src="iamges/logo.png" id="logo-img" alt="Sundargarh Engineering School logo"></a>
+  <div class="nav-links" id="navLinks">
+    <span class="icon" onclick="hidemenu()">&#10005;</span>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#admission">Admission</a></li>
+      <li><a href="#course_call">Course</a></li>
+      <li><a href="#fees">Fees</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+  <span class="icon" onclick="showmenu()">&#9776;</span>
+</nav>
+
+<!-- HOME -->
+<header class="hero" id="home">
+  <h1>Sundargarh Engineering School</h1>
+  <h2>Technical Institute in Odisha</h2>
+  <p>Sundargarh Engineering School provides one of the earliest forms of technical studies, which has been vital in setting the standard of brilliance.</p>
+  <a href="#admission" class="hero-btn">Admission Open</a>
+</header>
+
+<!-- COURSES -->
+<section id="course_call">
+  <h1>Courses We Offer</h1>
+  <p>We offer the best technical courses for students at Sundargarh Engineering School.</p>
+  <div class="row">
+    <div class="course-col"><h2>Computer Science Engineering</h2><p>The study of computation and information, from algorithms and data structures to software, hardware, artificial intelligence and cyber security.</p></div>
+    <div class="course-col"><h2>Civil Engineering</h2><p>A three-year course on the design, construction and maintenance of buildings, roads, bridges and dams.</p></div>
+    <div class="course-col"><h2>Mechanical Engineering</h2><p>A three-year course on the design, analysis, manufacturing and maintenance of mechanical systems, from tiny components to large power plants.</p></div>
+    <div class="course-col"><h2>Electrical Engineering</h2><p>A three-year course on designing, building and maintaining electrical systems, power generation and electronic circuits.</p></div>
+    <div class="course-col"><h2>Metallurgy Engineering</h2><p>A three-year course on the extraction, processing, testing and development of metals and their alloys.</p></div>
+    <div class="course-col"><h2>Electronics &amp; Telecom Engineering</h2><p>A three-year course on designing, manufacturing, installing and maintaining electronic and telecommunication equipment.</p></div>
+  </div>
+</section>
+
+<!-- SEATS -->
+<section class="alt" id="seats">
+  <h1>Seats We Offer</h1>
+  <p>The institute provides a 3-year Engineering Diploma (2 years for Lateral Entry) as per the syllabus prescribed by the State Council of Technical and Vocational Training, Government of Odisha.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Sl No</th><th>Course Name</th><th>Seats</th></tr>
+    <tr><td>01</td><td>Mechanical Engineering</td><td>90</td></tr>
+    <tr><td>02</td><td>Electrical Engineering</td><td>90</td></tr>
+    <tr><td>03</td><td>Civil Engineering</td><td>90</td></tr>
+    <tr><td>04</td><td>Computer Science Engineering</td><td>60</td></tr>
+    <tr><td>05</td><td>Electronics and Telecommunication Engineering</td><td>60</td></tr>
+    <tr><td>06</td><td>Metallurgical Engineering</td><td>30</td></tr>
+  </table></div>
+</section>
+
+<!-- FACILITIES -->
+<section id="facilities">
+  <h1>Our Facilities</h1>
+  <p>Facilities provided for students by Sundargarh Engineering School.</p>
+  <div class="row">
+    <div class="facilities-col"><img src="iamges/env.PNG" alt="College campus"><h3>College Environment</h3><p>A focused, well-equipped academic environment with spacious labs and workshops, a large library and computer labs.</p></div>
+    <div class="facilities-col"><img src="iamges/aud.jpg" alt="Auditorium"><h3>Auditorium</h3><p>A large indoor auditorium with a professional acoustic system and seating for about 200 people.</p></div>
+    <div class="facilities-col"><img src="iamges/hostel.png" alt="Hostel"><h3>Hostel</h3><p>Well-furnished rooms with a separate mess, administrative office and warden quarters.</p></div>
+  </div>
+  <h1 style="margin-top:50px">Our Computer Science Department</h1><br>
+  <div class="row">
+    <div class="facilities-col"><img src="iamges/lb1.jpg" alt="Smart room"><h3>Smart Room</h3><p>A smart classroom with digital teaching tools for interactive lessons.</p></div>
+    <div class="facilities-col"><img src="iamges/lb2.jpg" alt="Computer lab"><h3>Computer Lab</h3><p>More than 100 computers set aside for students to do their practicals.</p></div>
+    <div class="facilities-col"><img src="iamges/csr.jpg" alt="Classroom"><h3>Class Room</h3><p>Well-arranged desks and benches, with a large whiteboard and teacher’s desk at the front.</p></div>
+  </div>
+</section>
+
+<!-- ADMISSION -->
+<section id="admission">
+  <h1>Admission Form</h1><br>
+  <form class="r_form" id="admissionForm">
+    <div class="input_wrap"><label for="yourname">Your Name</label><div class="input_item"><i class="fa fa-user"></i><input type="text" class="input" id="yourname" placeholder="Enter your name" required></div></div>
+    <div class="input_wrap"><label for="emailaddress">Email Address</label><div class="input_item"><i class="fa fa-envelope"></i><input type="email" class="input" id="emailaddress" placeholder="Enter your email ID" required></div></div>
+    <div class="input_wrap"><label for="phone">Phone</label><div class="input_item"><i class="fa fa-phone-square"></i><input type="tel" class="input" id="phone" placeholder="Enter your 10-digit mobile number" pattern="[0-9]{10}" required></div></div>
+    <div class="input_wrap"><label>Gender</label><div class="input_radio">
+      <label><input type="radio" name="gender" value="male" checked> <i class="fa fa-male"></i> Male</label>
+      <label><input type="radio" name="gender" value="female"> <i class="fa fa-female"></i> Female</label>
+      <label><input type="radio" name="gender" value="others"> Others</label>
+    </div></div>
+    <div class="input_wrap"><label for="dob">Date of Birth</label><div class="input_item"><i class="fa fa-calendar"></i><input type="date" class="input" id="dob" required></div></div>
+    <div class="input_wrap"><label for="course">Course</label><div class="input_item"><i class="fa fa-caret-square-o-down"></i>
+      <select id="course" class="input" required>
+        <option value="">Select the course</option>
+        <option>Computer Science Engineering</option><option>Civil Engineering</option><option>Mechanical Engineering</option>
+        <option>Electrical Engineering</option><option>Metallurgy Engineering</option><option>Electronics &amp; Telecommunication Engineering</option>
+      </select></div></div>
+    <div class="input_wrap"><label for="file">12th or 10th Certificate</label><div class="input_item"><i class="fa fa-file"></i><input type="file" class="input" id="file" required></div></div>
+    <div class="input_wrap"><label for="password">Password</label><div class="input_item"><i class="fa fa-key"></i><input type="password" class="input" id="password" placeholder="Enter a password" minlength="6" required></div></div>
+    <div class="input_wrap"><label for="confirmpassword">Confirm Password</label><div class="input_item"><i class="fa fa-check-circle"></i><input type="password" class="input" id="confirmpassword" placeholder="Enter the password again" required></div></div>
+    <input type="submit" class="button" value="Register Now">
+    <input type="reset" class="clear_ad" value="Clear">
+    <p class="msg" id="admissionMsg"></p>
+  </form>
+</section>
+
+<!-- FEES -->
+<section class="alt" id="fees">
+  <h1>Online Pay Fees</h1><br>
+  <form class="r_form" id="feesForm">
+    <div class="input_wrap"><label for="feeCourse">Course</label><div class="input_item"><i class="fa fa-bars"></i>
+      <select id="feeCourse" class="input" required>
+        <option value="">Select the course</option>
+        <option>Computer Science</option><option>Civil</option><option>Mechanical</option>
+        <option>Electrical</option><option>Metallurgy</option><option>Electronics &amp; Telecommunication</option>
+      </select></div></div>
+    <div class="input_wrap"><label for="uid">Registration Roll No.</label><div class="input_item"><i class="fa fa-list-ol"></i><input type="text" class="input" id="uid" placeholder="Enter your registration number"></div></div>
+    <p class="hint">Example: CSE-F23022007001</p>
+    <input type="button" class="button" value="Get Details" onclick="getInputValue()">
+    <br><br>
+    <div class="input_wrap"><label>Student Name</label><div class="input_item"><i class="fa fa-user"></i><p id="demo" class="input"></p></div></div>
+    <div class="input_wrap"><label>Pending Fees Detail</label><div class="input_item"><i class="fa fa-credit-card"></i><p id="demo1" class="input"></p></div></div>
+    <input type="button" class="button" value="Pay Fees" onclick="payFees()">
+    <p class="msg" id="feesMsg"></p>
+  </form>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h1>Contact Us</h1><br>
+  <form class="r_form" id="contactForm">
+    <a href="https://maps.app.goo.gl/Jy8z9jvdiFprNHM2A" class="map-link" target="_blank" rel="noopener"><i class="fa fa-map-marker"></i> College Location</a>
+    <div class="input_wrap"><label for="cname">Your Name</label><div class="input_item"><i class="fa fa-user"></i><input type="text" class="input" id="cname" placeholder="Enter your name" required></div></div>
+    <div class="input_wrap"><label for="cemail">Email Address</label><div class="input_item"><i class="fa fa-envelope"></i><input type="email" class="input" id="cemail" placeholder="Enter your email ID" required></div></div>
+    <div class="input_wrap"><label for="cmsg">Message</label><div class="input_item"><i class="fa fa-commenting"></i><textarea class="input" id="cmsg" placeholder="Write your message..." required></textarea></div></div>
+    <input type="submit" class="button" value="Send Message">
+    <input type="reset" class="clear_ad" value="Clear">
+    <p class="msg" id="contactMsg"></p>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<section class="footer">
+  <h4>About Us</h4>
+  <p>Sundargarh Engineering School at Kirei provides one of the earliest forms of technical studies, which has been vital in setting the standard of brilliance.</p>
+  <p id="copyright">Made with &#10084; by Soham Behera, Sandeep Bhadra, Shiba Meher, Arun Majhi, Manish Sahoo.</p>
+</section>
+
+<script>
+// Mobile menu
+var navLinks = document.getElementById("navLinks");
+function showmenu(){ navLinks.style.right = "0"; }
+function hidemenu(){ navLinks.style.right = "-220px"; }
+document.querySelectorAll(".nav-links a").forEach(function(a){ a.addEventListener("click", hidemenu); });
+
+// Admission form
+document.getElementById("admissionForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  var msg = document.getElementById("admissionMsg");
+  if (document.getElementById("password").value !== document.getElementById("confirmpassword").value) {
+    msg.style.color = "#c0392b"; msg.textContent = "Passwords do not match. Enter the same password in both fields.";
+    return;
+  }
+  msg.style.color = ""; msg.textContent = "Thanks for registering, " + document.getElementById("yourname").value + "! We will contact you soon.";
+  this.reset();
+});
+
+// Fees: sample student records (replace with real data or a backend later)
+var students = {
+  "CSE-F23022007001": { name: "Rahul Kumar",  course: "Computer Science", pending: 12500 },
+  "E-F23022007002": { name: "Lily Goud",   course: "Electrical",            pending: 0 },
+  "MEC-F23022007003": { name: "Amit Patel",   course: "Mechanical",       pending: 8000 }
+};
+var current = null;
+function getInputValue(){
+  var id = document.getElementById("uid").value.trim().toUpperCase();
+  var s = students[id];
+  document.getElementById("feesMsg").textContent = "";
+  if (!s) {
+    current = null;
+    document.getElementById("demo").textContent = "No student found";
+    document.getElementById("demo1").textContent = "Check the registration number and try again";
+    return;
+  }
+  current = s;
+  document.getElementById("demo").textContent = s.name + " (" + s.course + ")";
+  document.getElementById("demo1").textContent = s.pending ? "₹" + s.pending.toLocaleString("en-IN") + " pending" : "No pending fees";
+}
+function payFees(){
+  var msg = document.getElementById("feesMsg");
+  if (!current) { msg.textContent = "Enter your registration number and click Get Details first."; return; }
+  if (!current.pending) { msg.textContent = "You have no pending fees."; return; }
+  current.pending = 0;
+  document.getElementById("demo1").textContent = "No pending fees";
+  msg.textContent = "Payment successful. Thank you – Team SES.";
+}
+
+// Contact form
+document.getElementById("contactForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  document.getElementById("contactMsg").textContent = "Your message was sent. Thank you – Team SES.";
+  this.reset();
+});
+</script>
+</body>
+</html>
